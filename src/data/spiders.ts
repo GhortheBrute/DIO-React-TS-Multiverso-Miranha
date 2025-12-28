@@ -1,4 +1,25 @@
-export const spidersData = [
+interface Movie {
+    id: number;
+    title: string;
+    year: number;
+    director: string;
+    synopsis: string;
+    trailer: string;
+    logo: string;
+    gallery: (string | {thumb: string, full: string})[];
+}
+
+export interface ISpiderData {
+    id: string;
+    name: string;
+    controllerId: string;
+    details?: string;
+    image: string;
+    background: string;
+    movies: Movie[];
+}
+
+export const spidersData: ISpiderData[] = [
     {
         id: 'tobey-maguire',
         name: 'Tobey Maguire',
@@ -72,6 +93,7 @@ export const spidersData = [
                 id: 1,
                 title: 'Homem-Aranha: De Volta ao lar',
                 year: 2017,
+                director: 'Jon Watts',
                 synopsis: 'Após atuar ao lado dos Vingadores, chegou a hora de Peter Parker (Tom Holland) voltar para casa e para a sua vida, já não mais tão normal. Lutando diariamente contra pequenos crimes nas redondezas, ele pensa ter encontrado a missão de sua vida quando o terrível vilão Abutre (Michael Keaton) surge amedrontando a cidade. O problema é que a tarefa não será tão fácil como ele imaginava.',
                 trailer: 'https://www.youtube.com/embed/2x-2iYxgMFU?si=RIsH6wxmOmpaPYSf',
                 logo: '/assets/images/spiderman-tom/movie-01/logo.png',
@@ -86,6 +108,7 @@ export const spidersData = [
                 id: 2,
                 title: 'Homem-Aranha 2: Longe de Casa',
                 year: 2019,
+                director: 'Jon Watts',
                 synopsis: 'Peter Parker (Tom Holland) está em uma viagem de duas semanas pela Europa, ao lado de seus amigos de colégio, quando é surpreendido pela visita de Nick Fury (Samuel L. Jackson). Precisando de ajuda para enfrentar monstros nomeados como Elementais, Fury o convoca para lutar ao lado de Mysterio (Jake Gyllenhaal), um novo herói que afirma ter vindo de uma Terra paralela. Além da nova ameaça, Peter precisa lidar com a lacuna deixada por Tony Stark, que deixou para si seu óculos pessoal, com acesso a um sistema de inteligência artificial associado à Stark Industries.',
                 trailer: 'https://www.youtube.com/embed/tcG3Mc4XJpg?si=1JXnODO9swP2p6PI',
                 logo: '/assets/images/spiderman-tom/movie-02/logo.png',
@@ -99,6 +122,7 @@ export const spidersData = [
                 id: 3,
                 title: 'Homem-Aranha 3: De Volta para Casa',
                 year: 2021,
+                director: 'Jon Watts',
                 synopsis: 'Peter Parker (Tom Holland) precisará lidar com as consequências da sua identidade como o herói mais querido do mundo após ter sido revelada pela reportagem do Clarim Diário, com uma gravação feita por Mysterio (Jake Gyllenhaal) no filme anterior. Incapaz de separar sua vida normal das aventuras de ser um super-herói, além de ter sua reputação arruinada por acharem que foi ele quem matou Mysterio e pondo em risco seus entes mais queridos, Parker pede ao Doutor Estranho (Benedict Cumberbatch) para que todos esqueçam sua verdadeira identidade. Entretanto, o feitiço não sai como planejado e a situação torna-se ainda mais perigosa quando vilões de outras versões de Homem-Aranha de outro universos acabam indo para seu mundo. Agora, Peter não só deter vilões de suas outras versões e fazer com que eles voltem para seu universo original, mas também aprender que, com grandes poderes vem grandes responsabilidades.',
                 trailer: 'https://www.youtube.com/embed/CyiiEJRZjSU?si=1aCm6ng4ysbmbLOR',
                 logo: '/assets/images/spiderman-tom/movie-03/logo.png',
@@ -122,6 +146,7 @@ export const spidersData = [
                 id: 1,
                 title: 'O Espetacular Homem-Aranha',
                 year: 2012,
+                director: 'Mark Webb',
                 synopsis: 'Peter Parker (Andrew Garfield) é um rapaz tímido e estudioso, que inicou recentemente um namoro com a bela Gwen Stacy (Emma Stone), sua colega de colégio. Ele vive com os tios, May (Sally Field) e Ben (Martin Sheen), desde que foi deixado pelos pais, Richard (Campbell Scott) e Mary (Embeth Davidtz). Certo dia, o jovem encontra uma misteriosa maleta que pertenceu a seu pai. O artefato faz com que visite o laboratório do Dr. Curt Connors (Rhys Ifans) na Oscorp. Parker está em busca de respostas sobre o que aconteceu com os pais, só que acaba entrando em rota de colisão com o perigoso alter-ego de Connors, o vilão Lagarto.',
                 trailer: 'https://www.youtube.com/embed/6nzNdpJ3qMo?si=4kKqqAM6YtKqldto',
                 logo: '/assets/images/spiderman-andrew/movie-01/logo.png',
@@ -135,7 +160,8 @@ export const spidersData = [
                 id: 2,
                 title: 'O Espetacular Homem-Aranha 2: A Ameaça de Eletro',
                 year: 2014,
-                synopsis: 'Após atuar ao lado dos Vingadores, chegou a hora de Peter Parker (Tom Holland) voltar para casa e para a sua vida, já não mais tão normal. Lutando diariamente contra pequenos crimes nas redondezas, ele pensa ter encontrado a missão de sua vida quando o terrível vilão Abutre (Michael Keaton) surge amedrontando a cidade. O problema é que a tarefa não será tão fácil como ele imaginava.',
+                director: 'Mark Webb',
+                synopsis: 'Peter Parker (Andrew Garfield) adora ser o Homem-Aranha, por mais que ser o herói aracnídeo o coloque em situações bem complicadas, especialmente com sua namorada Gwen Stacy (Emma Stone) e sua tia May (Sally Field). Apesar disto, ele equilibra suas várias facetas da forma que pode. No momento, Peter está mais preocupado é com o fantasma da promessa feita ao pai de Gwen, de que se afastaria dela para protegê-la. Ao mesmo tempo ele precisa lidar com o retorno de um velho amigo, Harry Osborn (Dane DeHaan), e o surgimento de um vilão poderoso: Electro (Jamie Foxx).',
                 trailer: 'https://www.youtube.com/embed/2x-2iYxgMFU?si=RIsH6wxmOmpaPYSf',
                 logo: '/assets/images/spiderman-andrew/movie-02/logo.png',
                 gallery: [

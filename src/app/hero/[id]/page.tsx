@@ -9,7 +9,11 @@ import '@/styles/internal.css';
 import { Fancybox } from "@fancyapps/ui";
 import "@fancyapps/ui/dist/fancybox/fancybox.css";
 
-export default function HeroPage({ params }) {
+interface HeroPageProps {
+    params: Promise<{ id: string }>;
+}
+
+export default function HeroPage({ params }: HeroPageProps) {
     // CORREÇÃO AQUI: Removemos o .id do final.
     // Agora estamos pegando o 'id' de dentro do objeto resolvedParams.
     const resolvedParams = use(params);
@@ -31,7 +35,7 @@ export default function HeroPage({ params }) {
                     autoplay: true,
                 },
             },
-        });
+        } as any);
 
         // Limpeza: destrói o Fancybox quando saímos da página.
         return () => {
